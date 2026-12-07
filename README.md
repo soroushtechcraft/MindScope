@@ -49,4 +49,4 @@ This MVP is designed for local use. It has no authentication, authorization, CSR
 MindScope is a SoroushTechCraft project. See [brand guidelines](docs/brand.md).
 
 ## License
-No license has been added yet. Unless a license is explicitly added, all rights remain with the copyright holder.
+This project is licensed under the [MIT License](LICENSE). You may use, modify, and distribute the software under its terms.
