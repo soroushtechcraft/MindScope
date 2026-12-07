@@ -1,6 +1,8 @@
 # MindScope
 ### A cognitive research companion by SoroushTechCraft
 
+[English](README.md) · [فارسی](README.fa.md) · [Русский](README.ru.md)
+
 MindScope is a local-first workspace for recording attention sessions, running a simple word-recall exercise, and exploring descriptive trends. It is an educational/research-support prototype, **not** a medical, diagnostic, or validated psychometric instrument.
 
 **Languages:** فارسی · English · Русский  
