@@ -3,7 +3,7 @@
 
 [English](README.md) · [فارسی](README.fa.md) · [Русский](README.ru.md)
 
-MindScope is a local-first workspace for recording attention sessions, running a simple word-recall exercise, and exploring descriptive trends. It is an educational/research-support prototype, **not** a medical, diagnostic, or validated psychometric instrument.
+MindScope lets you record focus sessions, try a short word-recall task, and review simple trends in your own results. It is a local-first research prototype for learning and exploration—not a medical tool, diagnostic system, or validated psychometric test.
 
 **Languages:** فارسی · English · Русский  
 **Stack:** Python, FastAPI, SQLite, HTML, CSS, JavaScript
